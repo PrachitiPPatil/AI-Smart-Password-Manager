@@ -1,0 +1,10 @@
+customtkinter
+cryptography
+bcrypt
+zxcvbn
+requests
+pyperclip
+Pillow
+pandas
+openai
+python-dotenv
